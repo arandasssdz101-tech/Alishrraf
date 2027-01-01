@@ -1,0 +1,15 @@
+{
+	"appId": "com.school.admin",
+	"appName": "الإشراف التربوي",
+	"webDir": "www",
+	"android": {
+		"minWebViewVersion": 55,
+		"allowMixedContent": false
+	},
+	"plugins": {
+		"SystemBars": {
+			"insetsHandling": "css",
+			"initialViewportFitValueHint": "cover"
+		}
+	}
+}
