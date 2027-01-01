@@ -1,0 +1,1 @@
+const e="ds-input min-h-11 text-base";function t(){return{studentId:null,name:"",className:"",hours:"",absenceDate:"",reason:"",firstNotice:"",secondNotice:"",excuse:"",struckDate:""}}export{e as I,t as e};
